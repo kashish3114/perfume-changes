@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "7185138745390",
+    "title": "Night Fever Unisex Perfume - 100ml (GPay)",
+    "brand": "Dior",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Unisex",
+    "inStock": false,
+    "slug": "night-fever-unisex-perfume-100ml-gpay",
+    "description": "Step into the allure of the night with our ‘Night Fever’ perfume, a fragrance designed to captivate. It begins with a zesty burst of orange and bergamot mandarin, creating an electrifying first impression. As the scent unfolds, fruity notes of peach, rhubarb, and forest berries add a luscious sweetn...",
+    "category": "GPay",
+    "notes": [
+      "Citrus",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "price": 1,
+    "salePrice": 1,
+    "discount": 0,
+    "rating": 4.2,
+    "reviewsCount": 124,
+    "image": "/images/perfume_sleek_1784660046118.png",
+    "images": [
+      "/images/perfume_sleek_1784660046118.png",
+      "/images/perfume_vintage_1784660057925.png"
+    ],
+    "isBestseller": true,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7592224456750",
+    "title": "Perfumed Bathing Bar (Soaps) For Men - 6 x 100g",
+    "brand": "Armaf",
+    "concentration": "Bathing Bar",
+    "gender": "Men",
+    "inStock": true,
+    "slug": "perfumed-bathing-bar-soaps-for-men-6-x-100g",
+    "description": "Your bathing experience just got a 3x upgrade! Introducing the all-new C&S Perfumes Perfumed Bathing Soap for Men, feel the freshness and luxury in every wash. Inspired by your favourite perfume notes like White Oud, CEO Man, and SKAI Aquatic, these soaps leave a lasting impression, keeping you fresh a...",
+    "category": "Bathing Bar",
+    "notes": [
+      "Citrus",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "price": 498,
+    "salePrice": 349,
+    "discount": 30,
+    "rating": 4.3,
+    "reviewsCount": 161,
+    "image": "/images/perfume_vintage_1784660057925.png",
+    "images": [
+      "/images/perfume_vintage_1784660057925.png",
+      "/images/perfume_modern_1784660067627.png"
+    ],
+    "isBestseller": true,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7589366431790",
+    "title": "DC Joker Perfume (SPRT)",
+    "brand": "Dior",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "dc-joker-perfume-shiprocket",
+    "description": "Embrace the chaos with the Joker. This perfume is daring, unpredictable, and full of character. Pineapple and citrus strike with a bold and playful opening. At its heart, leather, amber, and sugary notes bring depth with an edge of mischief. Ambergris, vanilla, and moss create a lasting base that is...",
+    "category": "Shiprocket",
+    "notes": [
+      "Citrus",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "price": 799,
+    "salePrice": 799,
+    "discount": 0,
+    "rating": 4.4,
+    "reviewsCount": 198,
+    "image": "/images/perfume_modern_1784660067627.png",
+    "images": [
+      "/images/perfume_modern_1784660067627.png",
+      "/images/perfume_elegant_1784660079140.png"
+    ],
+    "isBestseller": true,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  {
+    "id": "7589366399022",
+    "title": "DC Superman Perfume (SPRT)",
+    "brand": "Chanel",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Men",
+    "inStock": true,
+    "slug": "dc-superman-perfume-shiprocket",
+    "description": "The Superman perfume is a symbol of hope and strength. It begins with bergamot, grapefruit, and caramel that shine with confident energy. The heart of heliotrope, freesia, and orchid radiates balance and clarity. Musk, tonka, patchouli, and guaiacwood ground the fragrance with resilience and depth. ...",
+    "category": "Shiprocket",
+    "notes": [
+      "Citrus",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "price": 799,
+    "salePrice": 799,
+    "discount": 0,
+    "rating": 4.5,
+    "reviewsCount": 235,
+    "image": "/images/perfume_elegant_1784660079140.png",
+    "images": [
+      "/images/perfume_elegant_1784660079140.png",
+      "/images/perfume_gold_1784661624207.png"
+    ],
+    "isBestseller": true,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 75,
+      "y": 70
+    }
+  },
+  {
+    "id": "7589366366254",
+    "title": "DC The Flash Perfume (SPRT)",
+    "brand": "Afnan",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "dc-the-flash-perfume-shiprocket",
+    "description": "Run with the energy of The Flash. This perfume is fast, fresh, and full of life. Lemon and pineapple create a bright and vibrant opening. At the heart, lily of the valley, violet, and cedarwood add balance with a spark of freshness. Tonka, musk, and caramel form a lasting base that keeps the pace al...",
+    "category": "Shiprocket",
+    "notes": [
+      "Citrus",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "price": 799,
+    "salePrice": 799,
+    "discount": 0,
+    "rating": 4.6,
+    "reviewsCount": 272,
+    "image": "/images/perfume_gold_1784661624207.png",
+    "images": [
+      "/images/perfume_gold_1784661624207.png",
+      "/images/perfume_sapphire_1784661635266.png"
+    ],
+    "isBestseller": true,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7589366333486",
+    "title": "DC Wonder Woman Perfume (SPRT)",
+    "brand": "C&S Perfumes",
+    "concentration": "Extrait De Parfum",
+    "gender": "Women",
+    "inStock": true,
+    "slug": "dc-wonder-woman-perfume-shiprocket",
+    "description": "Suit up, once again, for the fearless warrior within you. The Wonder Woman perfume is a tribute to strength, compassion, and an unshakable spirit. A radiant blend of red fruits, rose, and bergamot lights up the top, while jasmine, cedarwood, orris, and a touch of caramel form a bold yet tender heart...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 799,
+    "salePrice": 799,
+    "discount": 0,
+    "rating": 4.7,
+    "reviewsCount": 309,
+    "image": "/images/perfume_sapphire_1784661635266.png",
+    "images": [
+      "/images/perfume_sapphire_1784661635266.png",
+      "/images/perfume_emerald_1784661645746.png"
+    ],
+    "isBestseller": true,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7589366300718",
+    "title": "Taurus Perfume- 100ml (SPRT)",
+    "brand": "Dior",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "taurus-perfume-100ml-shiprocket",
+    "description": "Taurus embodies calm and stability, deeply rooted in the Earth element. As the first of the Earth signs, this spicy-woody fragrance opens with green and pink pepper, reflecting Taurus’s strong yet gentle nature. The heart reveals warm woody and earthy notes of cypriol, cedarwood, and patchouli, enha...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.8,
+    "reviewsCount": 346,
+    "image": "/images/perfume_emerald_1784661645746.png",
+    "images": [
+      "/images/perfume_emerald_1784661645746.png",
+      "/images/perfume_ruby_1784661656064.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": true,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  {
+    "id": "7589366267950",
+    "title": "Luxury Oud Experience Perfume Set - 4 x 20ml (SPRT)",
+    "brand": "Armaf",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": false,
+    "slug": "luxury-oud-experience-perfume-set-4-x-20ml-shiprocket",
+    "description": "Indulge in the captivating magic of Oud with the Luxury Oud Experience Set. A set of 4 luxurious Oud perfumes, experience the strength of Oud, the richness of Oud GOLD, the serenity of White Oud and the mysteriousness of Oud DARK. Packaged luxuriously, this set is perfect to experience the intensity...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 1099,
+    "salePrice": 999,
+    "discount": 9,
+    "rating": 4.9,
+    "reviewsCount": 383,
+    "image": "/images/perfume_ruby_1784661656064.png",
+    "images": [
+      "/images/perfume_ruby_1784661656064.png",
+      "/images/perfume_crystal_1784661665901.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": true,
+    "hotspot": {
+      "x": 75,
+      "y": 70
+    }
+  },
+  {
+    "id": "7589366235182",
+    "title": "IMPACT Man Perfume - 100ml (SPRT)",
+    "brand": "Mancera",
+    "concentration": "Extrait De Parfum",
+    "gender": "Men",
+    "inStock": true,
+    "slug": "impact-man-perfume-100ml-shiprocket",
+    "description": "Get your hands on this classy and premium perfume from C&S Perfumes. In its top notes, the fragrance presents an intense touch of Mandarin Orange that contrasts with nutmeg and a warm hint of cardamom. The base note hides that mesmerizing touch of woody cedar. The fragrance leaves spicy and warm notes...",
+    "category": "Shiprocket",
+    "notes": [
+      "Woody",
+      "Oud",
+      "Sandalwood"
+    ],
+    "price": 899,
+    "salePrice": 799,
+    "discount": 11,
+    "rating": 4.2,
+    "reviewsCount": 420,
+    "image": "/images/perfume_crystal_1784661665901.png",
+    "images": [
+      "/images/perfume_crystal_1784661665901.png",
+      "/images/perfume_sleek_1784660046118.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": true,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7589366202414",
+    "title": "Luxury Collection Gift Set - 4 x 20ml (SPRT)",
+    "brand": "Chanel",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "luxury-collection-gift-set-4-x-20ml-shiprocket",
+    "description": "Enter into a magical world of luxury with the Luxury Experience Set. A set of 4 luxurious perfumes, experience the cool breezy vibe of Ocean Man, the intense dominance of CEO Man Intense, the richness of Oud GOLD, and the waves of B.L.U. Man. Packaged luxuriously, this set is perfect for a hands-on ...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 1199,
+    "salePrice": 1099,
+    "discount": 8,
+    "rating": 4.3,
+    "reviewsCount": 457,
+    "image": "/images/perfume_sleek_1784660046118.png",
+    "images": [
+      "/images/perfume_sleek_1784660046118.png",
+      "/images/perfume_vintage_1784660057925.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": true,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7589366169646",
+    "title": "Cancer Perfume - 100ml (SPRT)",
+    "brand": "Afnan",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "cancer-perfume-100ml-shiprocket",
+    "description": "The Cancer sign is deeply emotional, caring, and intuitive. This floral-woody fragrance begins with gentle notes of lily of the valley and apple, reflecting Cancer’s nurturing nature. The heart unfolds with floral and fruity tones of osmanthus, passionfruit, and jasmine, capturing the sign’s sensiti...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.4,
+    "reviewsCount": 494,
+    "image": "/images/perfume_vintage_1784660057925.png",
+    "images": [
+      "/images/perfume_vintage_1784660057925.png",
+      "/images/perfume_modern_1784660067627.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": true,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  {
+    "id": "7589366136878",
+    "title": "Leo Perfume - 100ml (SPRT)",
+    "brand": "C&S Perfumes",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "leo-perfume-100ml-shiprocket",
+    "description": "The Leo sign is confident, bold, and loves to be in the spotlight. This spicy-oriental fragrance opens with warm, spicy cinnamon, clove, and saffron notes, reflecting Leo’s charismatic and fiery nature. The heart reveals ambery and woody tones with carnation and cedarwood, capturing Leo’s luxurious ...",
+    "category": "Shiprocket",
+    "notes": [
+      "Sweet",
+      "Vanilla",
+      "Musk"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.5,
+    "reviewsCount": 531,
+    "image": "/images/perfume_modern_1784660067627.png",
+    "images": [
+      "/images/perfume_modern_1784660067627.png",
+      "/images/perfume_elegant_1784660079140.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": true,
+    "hotspot": {
+      "x": 75,
+      "y": 70
+    }
+  },
+  {
+    "id": "7589366071342",
+    "title": "DC Batman Perfume (SPRT)",
+    "brand": "Dior",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Men",
+    "inStock": true,
+    "slug": "dc-batman-perfume-shiprocket",
+    "description": "The Batman perfume is a journey into darkness and strength. It opens with clary sage, fig, and orange, sparking a sharp, commanding presence. At its heart, ambery, lavender, and cedarwood balance power with refined calm. Musk, tonka, vanilla, vetiver, and patchouli form a deep, lasting base that emb...",
+    "category": "Shiprocket",
+    "notes": [
+      "Sweet",
+      "Vanilla",
+      "Musk"
+    ],
+    "price": 799,
+    "salePrice": 799,
+    "discount": 0,
+    "rating": 4.6,
+    "reviewsCount": 568,
+    "image": "/images/perfume_elegant_1784660079140.png",
+    "images": [
+      "/images/perfume_elegant_1784660079140.png",
+      "/images/perfume_gold_1784661624207.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7589366038574",
+    "title": "DC Aquaman Perfume (SPRT)",
+    "brand": "Armaf",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Men",
+    "inStock": true,
+    "slug": "dc-aquaman-perfume-shiprocket",
+    "description": "The Aquaman perfume is a tribute to power and depth. It opens with mandarin, nutmeg, and lavendin that flow with fresh energy. The heart notes of lily of the valley and geranium reflect balance and calm. Tonka, patchouli, and moss create a deep, lasting base that embodies resilience and strength. Bo...",
+    "category": "Shiprocket",
+    "notes": [
+      "Aquatic",
+      "Fresh",
+      "Sea Breeze"
+    ],
+    "price": 799,
+    "salePrice": 799,
+    "discount": 0,
+    "rating": 4.7,
+    "reviewsCount": 605,
+    "image": "/images/perfume_gold_1784661624207.png",
+    "images": [
+      "/images/perfume_gold_1784661624207.png",
+      "/images/perfume_sapphire_1784661635266.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7589366005806",
+    "title": "Gemini Perfume - 100ml (SPRT)",
+    "brand": "Mancera",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": false,
+    "slug": "gemini-perfume-100ml-shiprocket",
+    "description": "Gemini is all about versatility and dynamic energy. This citrus-spicy fragrance opens with the freshness of bergamot and the lively spice of cardamom and incense, capturing Gemini’s lively and curious nature. The heart blends herbal and aromatic notes of geranium, clary sage, and lavender, reflectin...",
+    "category": "Shiprocket",
+    "notes": [
+      "Citrus",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.8,
+    "reviewsCount": 642,
+    "image": "/images/perfume_sapphire_1784661635266.png",
+    "images": [
+      "/images/perfume_sapphire_1784661635266.png",
+      "/images/perfume_emerald_1784661645746.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  {
+    "id": "7589365973038",
+    "title": "Hot & Classy Perfume Set - 2 x 50ml (SPRT)",
+    "brand": "Chanel",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "hot-classy-perfume-set-2-x-50ml-shiprocket",
+    "description": "Indulge your senses and transform every day into a captivating, glamorous, “who’s that girl” avatar with our ‘Hot &amp; Classy’ perfume combo. This enchanting duo of perfumes is meticulously crafted for the modern woman who exudes elegance, shows class in her every move, and is always turning heads ...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 1199,
+    "salePrice": 1099,
+    "discount": 8,
+    "rating": 4.9,
+    "reviewsCount": 679,
+    "image": "/images/perfume_emerald_1784661645746.png",
+    "images": [
+      "/images/perfume_emerald_1784661645746.png",
+      "/images/perfume_ruby_1784661656064.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 75,
+      "y": 70
+    }
+  },
+  {
+    "id": "7589365940270",
+    "title": "Sagittarius Perfume - 100ml (SPRT)",
+    "brand": "Afnan",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "sagittarius-perfume-100ml-shiprocket",
+    "description": "The Sagittarius sign is free-spirited and always on a quest for new experiences. This fruity-woody fragrance begins with the brightness of red fruits and the warmth of rose and saffron, reflecting Sagittarius’ vibrant and adventurous nature. The heart introduces gourmand notes of chocolate, leather,...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.2,
+    "reviewsCount": 716,
+    "image": "/images/perfume_ruby_1784661656064.png",
+    "images": [
+      "/images/perfume_ruby_1784661656064.png",
+      "/images/perfume_crystal_1784661665901.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7589365907502",
+    "title": "Scorpio Perfume - 100ml (SPRT)",
+    "brand": "C&S Perfumes",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "scorpio-perfume-100ml-shiprocket",
+    "description": "The Scorpio sign is intense, passionate, and deeply mysterious. This floral-citrus fragrance starts with the vibrant freshness of geranium, bergamot, and orange, hinting at Scorpio’s magnetic presence. The heart unfolds with spicy notes and the richness of magnolia and sandalwood, revealing Scorpio’...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.3,
+    "reviewsCount": 753,
+    "image": "/images/perfume_crystal_1784661665901.png",
+    "images": [
+      "/images/perfume_crystal_1784661665901.png",
+      "/images/perfume_sleek_1784660046118.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7589365874734",
+    "title": "Capricorn Perfume - 100ml (SPRT)",
+    "brand": "Dior",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "capricorn-perfume-100ml-shiprocket",
+    "description": "The Capricorn sign is the definition of strength, discipline, and resilience. This citrus-spicy fragrance starts with the fresh, invigorating notes of bergamot, grapefruit, and pink pepper, reflecting Capricorn’s determined and grounded nature. The heart of geranium and jasmine introduces floral and...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.4,
+    "reviewsCount": 790,
+    "image": "/images/perfume_sleek_1784660046118.png",
+    "images": [
+      "/images/perfume_sleek_1784660046118.png",
+      "/images/perfume_vintage_1784660057925.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  {
+    "id": "7589365841966",
+    "title": "Aries Perfume - 100ml (SPRT)",
+    "brand": "Armaf",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "aries-perfume-100ml-shiprocket",
+    "description": "The Aries sign is bold, energetic, and full of passion. This oriental-woody fragrance ignites with the intense notes of incense, oriental tones, and oud, capturing Aries' adventurous spirit. The heart unfolds with floral and woody notes, adding depth to Aries' dynamic nature. The base of ambery, lea...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.5,
+    "reviewsCount": 827,
+    "image": "/images/perfume_vintage_1784660057925.png",
+    "images": [
+      "/images/perfume_vintage_1784660057925.png",
+      "/images/perfume_modern_1784660067627.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 75,
+      "y": 70
+    }
+  },
+  {
+    "id": "7589365809198",
+    "title": "Libra Perfume - 100ml (SPRT)",
+    "brand": "Mancera",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "libra-perfume-100ml-shiprocket",
+    "description": "The Libra sign is all about balance, harmony, and beauty. This spicy-citrus fragrance opens with soft, sweet notes of mandarin and sage, reflecting the sign’s love for peace and elegance. The heart reveals a blend of floral tones with ambergris, lavender, and caramel, capturing Libra’s friendly and ...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.6,
+    "reviewsCount": 864,
+    "image": "/images/perfume_modern_1784660067627.png",
+    "images": [
+      "/images/perfume_modern_1784660067627.png",
+      "/images/perfume_elegant_1784660079140.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7589365776430",
+    "title": "Virgo Perfume - 100ml (SPRT)",
+    "brand": "Chanel",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Unisex",
+    "inStock": false,
+    "slug": "virgo-perfume-100ml-shiprocket",
+    "description": "The Virgo sign is meticulous and strives for perfection. This citrus-spicy fragrance opens with crisp notes of aldehydic, bergamot, ginger, and grapefruit, capturing Virgo’s attention to detail. The heart reveals ambery and woody tones of cashmere and lavender, reflecting the sign’s calm and organis...",
+    "category": "Shiprocket",
+    "notes": [
+      "Citrus",
+      "Bergamot",
+      "Mandarin"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.7,
+    "reviewsCount": 901,
+    "image": "/images/perfume_elegant_1784660079140.png",
+    "images": [
+      "/images/perfume_elegant_1784660079140.png",
+      "/images/perfume_gold_1784661624207.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7589365743662",
+    "title": "Aquarius Perfume - 100ml (SPRT)",
+    "brand": "Afnan",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "aquarius-perfume-100ml-shiprocket",
+    "description": "The Aquarius sign is forward-thinking, inventive, and full of curiosity. This citrus-spicy fragrance opens with bright notes of apple, bergamot, cardamom, lavandin, and pink pepper, representing Aquarius' innovative and unconventional nature. The heart reveals aqueous and floral tones of lily of the...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.8,
+    "reviewsCount": 938,
+    "image": "/images/perfume_gold_1784661624207.png",
+    "images": [
+      "/images/perfume_gold_1784661624207.png",
+      "/images/perfume_sapphire_1784661635266.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  {
+    "id": "7589365710894",
+    "title": "Pisces Perfume - 100ml (SPRT)",
+    "brand": "C&S Perfumes",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "pisces-perfume-100ml-shiprocket",
+    "description": "The Pisces sign is a dreamer, deeply intuitive and imaginative. This citrus-floral fragrance opens with a blend of lemon, clary sage, blackcurrant, cardamom, and bergamot, reflecting Pisces’s gentle and creative nature. The heart blossoms with floral notes of freesia, jasmine, rose, violet, and orri...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 899,
+    "discount": 0,
+    "rating": 4.9,
+    "reviewsCount": 975,
+    "image": "/images/perfume_sapphire_1784661635266.png",
+    "images": [
+      "/images/perfume_sapphire_1784661635266.png",
+      "/images/perfume_emerald_1784661645746.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 75,
+      "y": 70
+    }
+  },
+  {
+    "id": "7589365678126",
+    "title": "DC Harley Quinn Perfume (SPRT)",
+    "brand": "Dior",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "dc-harley-quinn-perfume-shiprocket",
+    "description": "Step into Harley Quinn’s world of chaos and charm. This perfume opens with a daring mix of apple, liquor, mandarin, and red fruits that spark instant intrigue. At its heart, jasmine, orange blossom, and rose strike with fearless flair, while amber, moss, patchouli, and vanilla create a deep, lasting...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 799,
+    "salePrice": 799,
+    "discount": 0,
+    "rating": 4.2,
+    "reviewsCount": 1012,
+    "image": "/images/perfume_emerald_1784661645746.png",
+    "images": [
+      "/images/perfume_emerald_1784661645746.png",
+      "/images/perfume_ruby_1784661656064.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7589365645358",
+    "title": "Narco Unisex Perfume - 100ml (SPRT)",
+    "brand": "Armaf",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "narco-unisex-perfume-100ml-shiprocket",
+    "description": "Experience the bold allure of ‘Narco’ perfume, a scent that promises to leave an unforgettable impression. It opens with a refreshing burst of bergamot, like a crisp breeze awakening your senses. The heart reveals an intriguing blend of jasmine, orange, and sweet pea, crafting a unique floral sweetn...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 799,
+    "discount": 11,
+    "rating": 4.3,
+    "reviewsCount": 1049,
+    "image": "/images/perfume_ruby_1784661656064.png",
+    "images": [
+      "/images/perfume_ruby_1784661656064.png",
+      "/images/perfume_crystal_1784661665901.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7589365612590",
+    "title": "Dynamite Perfume - 100ml (SPRT)",
+    "brand": "Mancera",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "dynamite-perfume-100ml-shiprocket",
+    "description": "Freshness meets confidence with Dynamite. A rush of zesty lemon, juicy mandarin, and bright bergamot bursts through the air, instantly lifting your spirits. As the scent settles, the crisp elegance of cedarwood and jasmine takes over, adding a refined touch. Beneath it all, a wave of musk, moss, and...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 799,
+    "discount": 11,
+    "rating": 4.4,
+    "reviewsCount": 1086,
+    "image": "/images/perfume_crystal_1784661665901.png",
+    "images": [
+      "/images/perfume_crystal_1784661665901.png",
+      "/images/perfume_sleek_1784660046118.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  {
+    "id": "7589365579822",
+    "title": "GLAM Woman Perfume - 100ml (SPRT)",
+    "brand": "Chanel",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Women",
+    "inStock": true,
+    "slug": "glam-woman-perfume-100ml-shiprocket",
+    "description": "A dresser-essential for a modern woman who likes to take a road less travelled. Step into an unconventional world with an Eau De Parfum that is glamorous, classy and magnetic. Enjoy an indulgent fragrance that is sensual and so full of character that it is almost impossible to miss! 🌺 Be a head-tur...",
+    "category": "Shiprocket",
+    "notes": [
+      "Woody",
+      "Spicy",
+      "Amber"
+    ],
+    "price": 999,
+    "salePrice": 899,
+    "discount": 10,
+    "rating": 4.5,
+    "reviewsCount": 1123,
+    "image": "/images/perfume_sleek_1784660046118.png",
+    "images": [
+      "/images/perfume_sleek_1784660046118.png",
+      "/images/perfume_vintage_1784660057925.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 75,
+      "y": 70
+    }
+  },
+  {
+    "id": "7589365547054",
+    "title": "Ghost Perfume - 100ml (SPRT)",
+    "brand": "Afnan",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": false,
+    "slug": "ghost-perfume-100ml-shiprocket",
+    "description": "Own the night with Ghost. A bold spark of citrus and green spice ignites your senses, setting the stage for an alluring presence. As the fragrance unfolds, caramel melts into delicate jasmine and violet, adding a touch of mystery. Finally, the deep warmth of ambery cedarwood, rugged leather, and sof...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 799,
+    "discount": 11,
+    "rating": 4.6,
+    "reviewsCount": 1160,
+    "image": "/images/perfume_vintage_1784660057925.png",
+    "images": [
+      "/images/perfume_vintage_1784660057925.png",
+      "/images/perfume_modern_1784660067627.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7589365481518",
+    "title": "Beast Perfume - 100ml (SPRT)",
+    "brand": "C&S Perfumes",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "beast-perfume-100ml-shiprocket",
+    "description": "Unleash your fire with Beast. The first spritz teases the senses with a bold contrast, sweet, juicy raspberry meets smoky birch and crisp geranium, creating a thrilling first impression. Then, the heart pulses with fiery saffron, rugged leather, and earthy patchouli, adding layers of warmth and inte...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 799,
+    "discount": 11,
+    "rating": 4.7,
+    "reviewsCount": 1197,
+    "image": "/images/perfume_modern_1784660067627.png",
+    "images": [
+      "/images/perfume_modern_1784660067627.png",
+      "/images/perfume_elegant_1784660079140.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7589365448750",
+    "title": "CEO Woman Perfume - 100ml (SPRT)",
+    "brand": "Dior",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Women",
+    "inStock": true,
+    "slug": "ceo-woman-perfume-100ml-shiprocket",
+    "description": "CEO Woman Perfume is a handpicked fragrance for women who like facing challenges heads on. Its captivating scent not only makes you the talk of the town but also fills your senses with the confidence to seize the day. 🌻 The hint of musk and earthy notes of leather, tonka and vanilla make this fragr...",
+    "category": "Shiprocket",
+    "notes": [
+      "Aquatic",
+      "Fresh",
+      "Sea Breeze"
+    ],
+    "price": 899,
+    "salePrice": 799,
+    "discount": 11,
+    "rating": 4.8,
+    "reviewsCount": 1234,
+    "image": "/images/perfume_elegant_1784660079140.png",
+    "images": [
+      "/images/perfume_elegant_1784660079140.png",
+      "/images/perfume_gold_1784661624207.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  },
+  {
+    "id": "7589365415982",
+    "title": "Devil Unisex Perfume - 100ml (SPRT)",
+    "brand": "Armaf",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "devil-unisex-perfume-100ml-shiprocket",
+    "description": "Unleash your boldness with our daring ‘Devil’ perfume, where every spritz lights up your inner fire. It opens with a fierce hit of spicy saffron, instantly igniting your senses. This intensity gives way to a surprising sweetness, blending amber and cotton candy into a seductive combination. The frag...",
+    "category": "Shiprocket",
+    "notes": [
+      "Sweet",
+      "Vanilla",
+      "Musk"
+    ],
+    "price": 899,
+    "salePrice": 799,
+    "discount": 11,
+    "rating": 4.9,
+    "reviewsCount": 1271,
+    "image": "/images/perfume_gold_1784661624207.png",
+    "images": [
+      "/images/perfume_gold_1784661624207.png",
+      "/images/perfume_sapphire_1784661635266.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 75,
+      "y": 70
+    }
+  },
+  {
+    "id": "7589365383214",
+    "title": "Pure Musk Unisex Perfume - 100ml (SPRT)",
+    "brand": "Mancera",
+    "concentration": "Extrait De Parfum",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "pure-musk-unisex-perfume-100ml-shiprocket",
+    "description": "Discover pure serenity with our ‘Pure Musk’ perfume, a fragrance crafted to bring peace to your soul. Crisp Aldehydes and delicate Lily of the Valley bloom in the top notes, evoking a sense of beauty and purity. As you sink deeper, the calming heart of sandalwood and powdery accords offer a moment o...",
+    "category": "Shiprocket",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 899,
+    "salePrice": 799,
+    "discount": 11,
+    "rating": 4.2,
+    "reviewsCount": 1308,
+    "image": "/images/perfume_sapphire_1784661635266.png",
+    "images": [
+      "/images/perfume_sapphire_1784661635266.png",
+      "/images/perfume_emerald_1784661645746.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 30,
+      "y": 40
+    }
+  },
+  {
+    "id": "7585618362414",
+    "title": "Farahat 100ml | Dubai Collection",
+    "brand": "Chanel",
+    "concentration": "Eau De Parfum (EDP)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "farahat",
+    "description": "Rooted in the rich perfume traditions of the Middle East, Farahat opens with a bold accord of saffron, nutmeg, and lavender, where spice meets an unexpected softness. Oud and patchouli deepen the journey at the heart, casting an air of mystery and quiet strength. A warm, lasting finish of musk ancho...",
+    "category": "Perfume",
+    "notes": [
+      "Woody",
+      "Oud",
+      "Sandalwood"
+    ],
+    "price": 999,
+    "salePrice": 899,
+    "discount": 10,
+    "rating": 4.3,
+    "reviewsCount": 1345,
+    "image": "/images/perfume_emerald_1784661645746.png",
+    "images": [
+      "/images/perfume_emerald_1784661645746.png",
+      "/images/perfume_ruby_1784661656064.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 45,
+      "y": 50
+    }
+  },
+  {
+    "id": "7585618296878",
+    "title": "TIMELESS FLORA 100ml | Dubai Collection",
+    "brand": "Afnan",
+    "concentration": "Eau De Toilette (EDT)",
+    "gender": "Unisex",
+    "inStock": true,
+    "slug": "timeless-flora",
+    "description": "Timeless Flora opens with a luminous blend of peony, mandarin, and citrus that feels fresh yet effortlessly elegant. At its heart, rose and osmanthus bloom with soft femininity, while sandalwood, pink pepper, and patchouli leave behind a graceful trail of warmth and sophistication. A floral fragranc...",
+    "category": "Perfume",
+    "notes": [
+      "Floral",
+      "Rose",
+      "Jasmine"
+    ],
+    "price": 999,
+    "salePrice": 899,
+    "discount": 10,
+    "rating": 4.4,
+    "reviewsCount": 1382,
+    "image": "/images/perfume_ruby_1784661656064.png",
+    "images": [
+      "/images/perfume_ruby_1784661656064.png",
+      "/images/perfume_crystal_1784661665901.png"
+    ],
+    "isBestseller": false,
+    "isNewArrival": false,
+    "hotspot": {
+      "x": 60,
+      "y": 60
+    }
+  }
+]
